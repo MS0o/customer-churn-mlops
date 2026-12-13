@@ -1,4 +1,5 @@
 import os
+import time
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -80,6 +81,7 @@ def objective(trial):
         plt.close(fig_roc)
         mlflow.log_artifact(roc_path)
 
+        time.sleep(0.5)
         return metrics["f1_score"]
 
 if __name__ == "__main__":
