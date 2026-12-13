@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dossiers locaux MLflow, artéfacts et données
+mlruns/
+mlartifacts/
+mlflow.db
+artifacts/
+data/
